@@ -89,3 +89,7 @@ Choose, learn, and brew—easy and enjoyable! 🍻
 
 Грейнрус — ваш надёжный помощник в мире пивоварения.
 Выбирайте, учитесь, варите — легко и с удовольствием! 🍻
+
+---
+
+📂 **Кейс с описанием и скриншотами:** [sergkl.ru/ru/work/grainrus](https://sergkl.ru/ru/work/grainrus/) · Автор — Сергей Клюйков, портфолио: [sergkl.ru](https://sergkl.ru/ru/)
